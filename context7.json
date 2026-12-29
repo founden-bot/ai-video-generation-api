@@ -1,9 +1,15 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/founden-bot/ai-video-generation-api",
+  "public_key": "pk_gHRZDI3NQMQFTyaTdVIRS",
   "projectTitle": "AI Video Generation API (GenMagic)",
   "description": "REST API to generate video from text or images in your own code: text to video, image to video, consistent characters, finished narrated shorts and batches, with Veo, Seedance, Kling, Wan, Hailuo, Runway and Grok Imagine behind one key. Pay per clip, no subscription. Python, JavaScript, curl and the OpenAI SDK.",
-  "folders": ["docs"],
-  "excludeFiles": ["LICENSE"],
+  "folders": [
+    "docs"
+  ],
+  "excludeFiles": [
+    "LICENSE"
+  ],
   "rules": [
     "The base URL is https://genmagic.co/api/v1 and the header is Authorization: Bearer $GENMAGIC_API_KEY. Read the key from the environment on a server, never in a browser or a mobile app.",
     "Video is asynchronous: POST /videos answers with an id, then GET /videos/{id} every 10 seconds until status is completed or failed, or send webhook_url.",

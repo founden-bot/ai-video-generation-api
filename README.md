@@ -69,6 +69,9 @@ Complete programs are in [examples](examples). All of them were run against the 
 - Python: `pip install genmagic`
 - JavaScript and TypeScript: `npm install genmagic`
 - Vercel AI SDK: `npm install genmagic-ai-provider`
-- Claude Code, Cursor and other agents: the MCP server at `https://genmagic.co/api/mcp`
+- Claude Code, Grok Build (Cursor), VS Code, LM Studio and other MCP agents: remote MCP at `https://genmagic.co/api/mcp` ([one-click installers](https://genmagic.co/mcp?utm_source=github&utm_medium=docs&utm_campaign=ai-video-generation-api))
+- TypingMind (Claude, Gemini, Grok API users): [HTTP Action plugin JSON](https://genmagic.co/typingmind-plugin.json?bundle=all) and [setup guide](https://genmagic.co/typingmind?utm_source=github&utm_medium=docs&utm_campaign=ai-video-generation-api)
+- Make scenarios (commercial ad variants & Muse Video 2 spots): [ready-to-import blueprints](https://genmagic.co/make?utm_source=github&utm_medium=docs&utm_campaign=ai-video-generation-api#blueprints)
+- Commercial studios & agencies (multi-client brand kits, client portals, live model rates): [Studio workspace](https://genmagic.co/creative-studio-ai-production?utm_source=github&utm_medium=docs&utm_campaign=ai-video-generation-api)
 
 Every endpoint and field: [developer documentation](https://genmagic.co/developers?utm_source=github&utm_medium=docs&utm_campaign=ai-video-generation-api) and [openapi.json](https://genmagic.co/openapi.json).
